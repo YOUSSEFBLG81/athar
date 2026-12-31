@@ -1,0 +1,15 @@
+{
+  "appId": "ma.atharcafe.app",
+  "appName": "Athar Café",
+  "webDir": "dist",
+  "backgroundColor": "#121110",
+  "android": {
+    "backgroundColor": "#121110",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

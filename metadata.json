@@ -1,0 +1,6 @@
+{
+  "name": "Athar Café",
+  "description": "Application de gestion Athar Café (أثر كافيه) pour Android, iOS et ordinateur : espaces Admin, Barista et Client, QR codes intelligents, notifications, fidélité, abonnements et suivi des achats et ventes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
